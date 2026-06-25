@@ -305,3 +305,5 @@ Contributions of every kind are welcome: code, translations, bug reports, and do
 The code is [MIT licensed](LICENSE), so fork it, remix it, and host your own world.
 
 The bundled third-party art assets (models, textures, HDRIs) keep their own licenses, all CC0 public domain except the MIT water normal maps, documented per pack in [CREDITS.md](CREDITS.md).
+#   w o r l d - o f - c l a u d e c r a f t - m a i n  
+ 
